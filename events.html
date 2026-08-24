@@ -20,6 +20,7 @@
         --color-custom-lightgreen: #01C8FF;
         --color-custom-grey: [rgba(241,242,245,1)];
          --shadow-custom:  0px 8px 35px 0px rgba(0, 0, 0, 0.05);
+         --shadow-card-custom: 0px 8px 35px 0px rgba(0, 0, 0, 0.1);
         /* leading */
         --leading-100: 100%;
         --leading-150: 150%;
@@ -73,7 +74,7 @@
        lg:overflow-visible lg:opacity-100 lg:py-0">
 
                             <div class="nav-item">
-                                <a href="#" class="font-normal text-base leading-[100%] text-custom-white hover:[-webkit-text-stroke:1px_white] hover:text-white transition-all duration-900
+                                <a href="#" class="font-normal text-base leading-[100%] text-custom-white hover:[-webkit-text-stroke:1px_white] hover:text-white transition-all duration-500 
          ">
                                     HOME
                                 </a>
@@ -120,7 +121,8 @@
 
                 </header>
                 <div class="heading mt-[131px] ml-[11px]">
-                    <p class="home text-base font-normal leading-[150%] text-custom-white cursor-pointer">Home > Events</p>
+                    <p class="home text-base font-normal leading-[150%] text-custom-white cursor-pointer">Home > Events
+                    </p>
                     <p class="main-heading text-custom-white text-6xl-custom font-semibold leading-[150%]">Events</p>
                 </div>
             </div>
@@ -133,17 +135,22 @@
                     <div class="img-p flex flex-col justify-center">
                         <img height="8" width="189" class="h-2 w-[189px] m-auto" src="/assets/images/line.png"
                             alt="blue-line-img">
-                        <p class="scetion-2-heading text-black font-bold leading-[150%] text-5xl text-center max-md:text-4xl max-[455px]:text-2xl-custom ">Choose your next event
+                        <p
+                            class="scetion-2-heading text-black font-bold leading-[150%] text-5xl text-center max-md:text-4xl max-[455px]:text-2xl-custom ">
+                            Choose your next event
                         </p>
                     </div>
                 </div>
                 <div class="whole-part flex flex-col gap-[25px] mt-[33px] ">
-                    <div class="part-1 grid grid-cols-3 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-[25px] max-lg:m-auto max-lg:w-fit">
+                    <div
+                        class="part-1 grid grid-cols-3 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-[25px] max-lg:m-auto max-lg:w-fit">
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:py-[18px] max-lg:px-[19px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:py-[18px] max-lg:px-[19px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -165,10 +172,12 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -190,37 +199,12 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
-                                ipsum
-                                dolar
-                                sit de</p>
-                            <div class="date flex gap-2 items-center mt-3">
-                                <img height="24" width="24" src="/assets/images/date.png" alt="date-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">10/02/2022</p>
-                            </div>
-                            <div class="location flex gap-2 items-center mt-[17px]">
-                                <img height="24" width="24" src="/assets/images/location.png" alt="location-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">Mumbai</p>
-                            </div>
-                            <div class="population flex gap-2 items-center mt-[14px]">
-                                <img height="24" width="24" src="/assets/images/population.png" alt="ppulation-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">1,080</p>
-                            </div>
-                            <button
-                                class=" mt-8 cursor-pointer h-[46px] w-[134px] rounded-[23px] bg-custom-blue py-[11px] px-[28px] text-custom-white font-semibold leading-[150%] text-base text-nowrap hover:text-custom-blue hover:bg-custom-lightgreen hover:transition duration-900">
-                                Go Check
-                            </button>
-                        </div>
-                    </div>
-                    <div class="part-1 grid grid-cols-3 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-[25px] max-lg:m-auto max-lg:w-fit">
-                        <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
-                            <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
-                                src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -242,10 +226,12 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -267,37 +253,12 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
-                                ipsum
-                                dolar
-                                sit de</p>
-                            <div class="date flex gap-2 items-center mt-3">
-                                <img height="24" width="24" src="/assets/images/date.png" alt="date-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">10/02/2022</p>
-                            </div>
-                            <div class="location flex gap-2 items-center mt-[17px]">
-                                <img height="24" width="24" src="/assets/images/location.png" alt="location-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">Mumbai</p>
-                            </div>
-                            <div class="population flex gap-2 items-center mt-[14px]">
-                                <img height="24" width="24" src="/assets/images/population.png" alt="ppulation-img">
-                                <p class="date-para text-grey text-base font-normal leading-[150%]">1,080</p>
-                            </div>
-                            <button
-                                class=" mt-8 cursor-pointer h-[46px] w-[134px] rounded-[23px] bg-custom-blue py-[11px] px-[28px] text-custom-white font-semibold leading-[150%] text-base text-nowrap hover:text-custom-blue hover:bg-custom-lightgreen hover:transition duration-900">
-                                Go Check
-                            </button>
-                        </div>
-                    </div>
-                    <div class="part-1 grid grid-cols-3 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-[25px] max-lg:m-auto max-lg:w-fit">
-                        <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
-                            <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
-                                src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -319,10 +280,40 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
+                                ipsum
+                                dolar
+                                sit de</p>
+                            <div class="date flex gap-2 items-center mt-3">
+                                <img height="24" width="24" src="/assets/images/date.png" alt="date-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">10/02/2022</p>
+                            </div>
+                            <div class="location flex gap-2 items-center mt-[17px]">
+                                <img height="24" width="24" src="/assets/images/location.png" alt="location-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">Mumbai</p>
+                            </div>
+                            <div class="population flex gap-2 items-center mt-[14px]">
+                                <img height="24" width="24" src="/assets/images/population.png" alt="ppulation-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">1,080</p>
+                            </div>
+                            <button
+                                class=" mt-8 cursor-pointer h-[46px] w-[134px] rounded-[23px] bg-custom-blue py-[11px] px-[28px] text-custom-white font-semibold leading-[150%] text-base text-nowrap hover:text-custom-blue hover:bg-custom-lightgreen hover:transition duration-900">
+                                Go Check
+                            </button>
+                        </div>
+
+                        <div
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
+                            <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
+                                src="/assets/images/two-hand-img.png" alt="card-img">
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -344,10 +335,39 @@
                             </button>
                         </div>
                         <div
-                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px]">
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
                             <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
                                 src="/assets/images/two-hand-img.png" alt="card-img">
-                            <p class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">Lorem
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
+                                ipsum
+                                dolar
+                                sit de</p>
+                            <div class="date flex gap-2 items-center mt-3">
+                                <img height="24" width="24" src="/assets/images/date.png" alt="date-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">10/02/2022</p>
+                            </div>
+                            <div class="location flex gap-2 items-center mt-[17px]">
+                                <img height="24" width="24" src="/assets/images/location.png" alt="location-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">Mumbai</p>
+                            </div>
+                            <div class="population flex gap-2 items-center mt-[14px]">
+                                <img height="24" width="24" src="/assets/images/population.png" alt="ppulation-img">
+                                <p class="date-para text-grey text-base font-normal leading-[150%]">1,080</p>
+                            </div>
+                            <button
+                                class=" mt-8 cursor-pointer h-[46px] w-[134px] rounded-[23px] bg-custom-blue py-[11px] px-[28px] text-custom-white font-semibold leading-[150%] text-base text-nowrap hover:text-custom-blue hover:bg-custom-lightgreen hover:transition duration-900">
+                                Go Check
+                            </button>
+                        </div>
+                        <div
+                            class="card max-w-[424px] w-full border border-solid border-custom-black rounded-[30px] pt-[35px] pr-[37px] pb-[30px] pl-[43px] max-lg:px-[19px] max-lg:py-[18px] hover:shadow-card-custom transition-all duration-600 hover:border-transparent">
+                            <img height="252px" width="344px" class="rounded-[20px] cursor-pointer w-fit"
+                                src="/assets/images/two-hand-img.png" alt="card-img">
+                            <p
+                                class="card-heading text-black text-2xl font-semibold leading-[150%] mt-[21px] max-xl:text-xl text-nowrap">
+                                Lorem
                                 ipsum
                                 dolar
                                 sit de</p>
@@ -371,6 +391,8 @@
                     </div>
                 </div>
             </div>
+        </div>
+        </div>
         </div>
     </section>
     <footer class="footer-f bg-black w-full  pt-[81px] pb-[25px] px-4 max-sm:pt-[60px] ">
